@@ -1,6 +1,6 @@
 # --- Dev/test (not installed in production) ---
 -r requirements.txt
-pytest==9.1.1
-ruff==0.17.2
-httpx==0.28.1
+pytest==9.2.0
+ruff==0.17.6
+httpx==0.29.0
 pip-audit==2.10.1
